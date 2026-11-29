@@ -22,8 +22,8 @@
     "topic": "Physics Prerequisites",
     "recording": "",
     "slides": "pdfs/HCNY prereq mechanics.pdf",
-    "homework": "",
-    "solutions": "",
+    "homework": "pdfs/Prerequisite Mechanics Homework_HCNY Dec AO Training 2026.pdf",
+    "solutions": "pdfs/Solutions_to_prerequisite_mechanics_homework.pdf",
     "pptx": "pptxs/HCNY prereq mechanics.pptx"
   },
   {
@@ -31,7 +31,7 @@
     "topic": "Celestial Coordinates and Time",
     "recording": "https://drive.google.com/file/d/1DyORpAxRNg6qpDt_9H5aLaUcVoOAvp8y/view?usp=sharing",
     "slides": "pdfs/Celestial Coordinates(merged).pdf",
-    "homework": "",
+    "homework": "pdfs/Celestial Coordinatesa_HCNY Dec AO Training 2026.pdf",
     "solutions": "",
     "pptx": "pptxs/Celestial Coordinates(merged).pptx"
   },

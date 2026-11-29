@@ -21,9 +21,10 @@
     "lesson": "Lesson 3",
     "topic": "Physics Prerequisites",
     "recording": "",
-    "slides": "",
+    "slides": "pdfs/HCNY prereq mechanics.pdf",
     "homework": "",
-    "solutions": ""
+    "solutions": "",
+    "pptx": "pptxs/HCNY prereq mechanics.pptx"
   },
   {
     "lesson": "Lesson 4",

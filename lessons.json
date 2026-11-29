@@ -38,9 +38,10 @@
     "lesson": "Lesson 5",
     "topic": "Celestial Mechanics",
     "recording": "",
-    "slides": "",
-    "homework": "",
-    "solutions": ""
+    "slides": "pdfs/Celestial Mechanics.pdf",
+    "homework": "pdfs/Celestial_Mechanics_HCNY_Revised.pdf",
+    "solutions": "",
+    "pptx": "pptxs/Celestial Mechanics.pptx"
   },
   {
     "lesson": "Lesson 6",

@@ -27,11 +27,12 @@
   },
   {
     "lesson": "Lesson 4",
-    "topic": "Lesson name to be announced",
+    "topic": "Celestial Coordinates",
     "recording": "",
-    "slides": "",
+    "slides": "pdfs/Celestial Coordinates.pdf",
     "homework": "",
-    "solutions": ""
+    "solutions": "",
+    "pptx": "pptxs/Celestial Coordinates.pptx"
   },
   {
     "lesson": "Lesson 5",

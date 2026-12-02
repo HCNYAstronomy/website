@@ -46,12 +46,12 @@
   },
   {
     "lesson": "Lesson 6",
-    "topic": Light and Optics",
+    "topic": "Light and Optics",
     "recording": "",
     "slides": "pdfs/2.21_annotated.pdf",
-    "homework": "Problems (Optics 2_12).pdf",
+    "homework": "pdfs/Problems (Optics 2_12).pdf",
     "solutions": "",
-    "pptx": "2.12_annotated.pptx"
+    "pptx": "pptxs/2.12_annotated.pptx"
   },
   {
     "lesson": "Lesson 7",

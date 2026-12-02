@@ -46,11 +46,12 @@
   },
   {
     "lesson": "Lesson 6",
-    "topic": "Photometry",
+    "topic": Light and Optics",
     "recording": "",
-    "slides": "",
-    "homework": "",
-    "solutions": ""
+    "slides": "pdfs/2.21_annotated.pdf",
+    "homework": "Problems (Optics 2_12).pdf",
+    "solutions": "",
+    "pptx": "2.12_annotated.pptx"
   },
   {
     "lesson": "Lesson 7",

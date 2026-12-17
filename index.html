@@ -6,7 +6,8 @@
   <title>Astronomy Olympiad Training · HCNY Astronomy</title>
   <meta name="description" content="Find recordings, slides, homework and solutions for HCNY Astronomy’s December 2026 Astronomy Olympiad training.">
   <link rel="icon" type="image/png" href="./favicon.png">
-  <link rel="stylesheet" href="styles.css?v=6">
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="styles.css?v=7">
   <script src="lessons.js?v=10" defer></script>
 </head>
 <body>
@@ -16,7 +17,7 @@
         <img src="./favicon.png" width="44" height="44" alt="">
         HCNY Astronomy
       </a>
-      <nav aria-label="Contact and project">
+      <nav aria-label="Site controls">
         <a href="mailto:hcnyastro@gmail.com" aria-label="Contact HCNY Astronomy">
           <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3.5 6 8.5 6.5L20.5 6"/></svg>
           <span>Contact</span>
@@ -27,6 +28,15 @@
           </svg>
           <span>GitHub</span>
         </a>
+        <button class="theme-toggle" type="button" aria-label="Dark mode" hidden>
+          <svg class="icon moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 13A9.5 9.5 0 0 1 11 3a9.2 9.2 0 1 0 10 10Z"/>
+          </svg>
+          <svg class="icon sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/>
+          </svg>
+        </button>
       </nav>
     </div>
   </header>

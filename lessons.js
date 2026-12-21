@@ -88,12 +88,33 @@ for (const button of filters) {
 }
 search.addEventListener('input', filterLessons);
 
+function renderAdditionalNotes(notes) {
+  const list = document.querySelector('#additional-notes-list');
+  for (const note of notes) {
+    const url = resourceUrl(note?.url, false);
+    if (!url || typeof note.title !== 'string' || !note.title.trim()) continue;
+
+    const item = document.createElement('li');
+    const link = document.createElement('a');
+    link.href = url;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.textContent = note.title.trim();
+    item.append(link);
+    list.append(item);
+  }
+  document.querySelector('#additional-notes-empty').hidden = list.childElementCount > 0;
+}
+
 async function loadLessons() {
   lessonStatus.textContent = 'Loading lessons…';
   try {
     const response = await fetch('./lessons.json', { cache: 'no-cache' });
     if (!response.ok) throw new Error('Unable to fetch lessons.');
-    const lessons = await response.json();
+    const data = await response.json();
+    const lessons = Array.isArray(data) ? data : data.lessons;
+    const notes = data.additionalNotes;
+    renderAdditionalNotes(Array.isArray(notes) ? notes : []);
     if (!lessons.length) {
       lessonStatus.textContent = 'Lessons will be posted here.';
       return;
@@ -113,3 +134,4 @@ async function loadLessons() {
 }
 
 loadLessons();
+

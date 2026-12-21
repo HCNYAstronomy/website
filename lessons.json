@@ -1,4 +1,6 @@
-[
+{
+  "additionalNotes": [],
+  "lessons": [
   {
     "lesson": "Lesson 1",
     "topic": "Math Prerequisites I",
@@ -110,3 +112,4 @@
     "solutions": ""
   }
 ]
+}

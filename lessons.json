@@ -1,120 +1,120 @@
 {
   "additionalNotes": [
-  {
-    "title": "Radiation Mechanisms, Spectra, Photometric Concepts, Magnitudes Notes",
-    "url": "pdfs/Radiation Mechanisms, Spectra, Photometric Concepts, Magnitudes.pdf"
-  }
+    {
+      "title": "Radiation Mechanisms, Spectra, Photometric Concepts, Magnitudes Notes",
+      "url": "pdfs/Radiation Mechanisms, Spectra, Photometric Concepts, Magnitudes.pdf"
+    }
   ],
   "lessons": [
-  {
-    "lesson": "Lesson 1",
-    "topic": "Math Prerequisites I",
-    "recording": "https://drive.google.com/file/d/19P-EMaGMeAQXpVHOSLXEwO32PvoCJK1y/view?usp=sharing",
-    "slides": "pdfs/Math Crash Course I.pdf",
-    "homework": "pdfs/Lesson 1 Homework.pdf",
-    "solutions": "",
-    "pptx": "pdfs/Math Crash Course I.pptx"
-  },
-  {
-    "lesson": "Lesson 2",
-    "topic": "Math Prerequisites II",
-    "recording": "https://youtu.be/nIjjBtzc7Z0",
-    "slides": "pdfs/calculus for beginners.pdf",
-    "homework": "",
-    "solutions": "",
-    "pptx": "pptxs/calculus for beginners.pptx"
-  },
-  {
-    "lesson": "Lesson 3",
-    "topic": "Physics Prerequisites",
-    "recording": "",
-    "slides": "pdfs/HCNY prereq mechanics.pdf",
-    "homework": "pdfs/Prerequisite Mechanics Homework _ HCNY Dec AO Training 2026.pdf",
-    "solutions": "pdfs/Solutions_to_prerequisite_mechanics_homework.pdf",
-    "pptx": "pptxs/HCNY prereq mechanics.pptx"
-  },
-  {
-    "lesson": "Lesson 4",
-    "topic": "Celestial Coordinates and Time",
-    "recording": "https://drive.google.com/file/d/1DyORpAxRNg6qpDt_9H5aLaUcVoOAvp8y/view?usp=sharing",
-    "slides": "pdfs/Celestial Coordinates(merged).pdf",
-    "homework": "pdfs/Celestial Coordinates _ HCNY Dec AO Training 2026.pdf",
-    "solutions": "",
-    "pptx": "pptxs/Celestial Coordinates(merged).pptx"
-  },
-  {
-    "lesson": "Lesson 5",
-    "topic": "Celestial Mechanics",
-    "recording": "https://youtu.be/915Al4M-NaE",
-    "slides": "pdfs/Celestial Mechanics.pdf",
-    "homework": "pdfs/Celestial_Mechanics_HCNY_Revised.pdf",
-    "solutions": "pdfs/Celestial Mechanics Solutions.pdf",
-    "pptx": "pptxs/Celestial Mechanics.pptx"
-  },
-  {
-    "lesson": "Lesson 6",
-    "topic": "Light and Optics",
-    "recording": "https://drive.google.com/file/d/1Chy1Lkl-VNJxLCbc7ulc2V8ozm00iWDn/view?usp=sharing",
-    "slides": "pdfs/2.12_annotated.pdf",
-    "homework": "pdfs/Problems (Optics 2_12).pdf",
-    "solutions": "",
-    "pptx": "pptxs/2.12_annotated.pptx"
-  },
-  {
-    "lesson": "Lesson 7",
-    "topic": "Photometry",
-    "recording": "",
-    "slides": "",
-    "homework": "",
-    "solutions": ""
-  },
-  {
-    "lesson": "Lesson 8",
-    "topic": "Thermodynamics",
-    "recording": "https://youtu.be/7ruiLqQ5iIk",
-    "slides": "",
-    "homework": "",
-    "solutions": ""
-  },
-  {
-    "lesson": "Lesson 9",
-    "topic": "Stellar Astrophysics",
-    "recording": "https://youtu.be/1wKWmuzM74M",
-    "slides": "https://docs.google.com/presentation/d/1bKpXffd15g9SpK1sU_XXembpXKVCUz_FRc7WkVHRios/edit?usp=sharing",
-    "homework": "",
-    "solutions": ""
-  },
-  {
-    "lesson": "Lesson 10",
-    "topic": "Solar System",
-    "recording": "https://youtu.be/KVfeTaixXho",
-    "slides": "pdfs/Lesson 10_ Solar System.pdf",
-    "homework": "",
-    "solutions": ""
-  },
-  {
-    "lesson": "Lesson 11",
-    "topic": "Cosmology",
-    "recording": "",
-    "slides": "https://docs.google.com/presentation/d/1SP9S2SJkspBukigpHyCRjczIY6AgperkTt2kxgZt-b0/edit?slide=id.h28c54d184aa84f10_0_0#slide=id.h28c54d184aa84f10_0_0",
-    "homework": "",
-    "solutions": ""
-  },
-  {
-    "lesson": "Lesson 12",
-    "topic": "Lesson name to be announced",
-    "recording": "",
-    "slides": "",
-    "homework": "",
-    "solutions": ""
-  },
-  {
-    "lesson": "Lesson 13",
-    "topic": "Lesson name to be announced",
-    "recording": "",
-    "slides": "",
-    "homework": "",
-    "solutions": ""
-  }
-]
+    {
+      "lesson": "Lesson 1",
+      "topic": "Math Prerequisites I",
+      "recording": "https://drive.google.com/file/d/19P-EMaGMeAQXpVHOSLXEwO32PvoCJK1y/view?usp=sharing",
+      "slides": "pdfs/Math Crash Course I.pdf",
+      "homework": "pdfs/Lesson 1 Homework.pdf",
+      "solutions": "",
+      "pptx": "pdfs/Math Crash Course I.pptx"
+    },
+    {
+      "lesson": "Lesson 2",
+      "topic": "Math Prerequisites II",
+      "recording": "https://youtu.be/nIjjBtzc7Z0",
+      "slides": "pdfs/calculus for beginners.pdf",
+      "homework": "",
+      "solutions": "",
+      "pptx": "pptxs/calculus for beginners.pptx"
+    },
+    {
+      "lesson": "Lesson 3",
+      "topic": "Physics Prerequisites",
+      "recording": "",
+      "slides": "pdfs/HCNY prereq mechanics.pdf",
+      "homework": "pdfs/Prerequisite Mechanics Homework _ HCNY Dec AO Training 2026.pdf",
+      "solutions": "pdfs/Solutions_to_prerequisite_mechanics_homework.pdf",
+      "pptx": "pptxs/HCNY prereq mechanics.pptx"
+    },
+    {
+      "lesson": "Lesson 4",
+      "topic": "Celestial Coordinates and Time",
+      "recording": "https://drive.google.com/file/d/1DyORpAxRNg6qpDt_9H5aLaUcVoOAvp8y/view?usp=sharing",
+      "slides": "pdfs/Celestial Coordinates(merged).pdf",
+      "homework": "pdfs/Celestial Coordinates _ HCNY Dec AO Training 2026.pdf",
+      "solutions": "",
+      "pptx": "pptxs/Celestial Coordinates(merged).pptx"
+    },
+    {
+      "lesson": "Lesson 5",
+      "topic": "Celestial Mechanics",
+      "recording": "https://youtu.be/915Al4M-NaE",
+      "slides": "pdfs/Celestial Mechanics.pdf",
+      "homework": "pdfs/Celestial_Mechanics_HCNY_Revised.pdf",
+      "solutions": "pdfs/Celestial Mechanics Solutions.pdf",
+      "pptx": "pptxs/Celestial Mechanics.pptx"
+    },
+    {
+      "lesson": "Lesson 6",
+      "topic": "Light and Optics",
+      "recording": "https://drive.google.com/file/d/1Chy1Lkl-VNJxLCbc7ulc2V8ozm00iWDn/view?usp=sharing",
+      "slides": "pdfs/2.12_annotated.pdf",
+      "homework": "pdfs/Problems (Optics 2_12).pdf",
+      "solutions": "",
+      "pptx": "pptxs/2.12_annotated.pptx"
+    },
+    {
+      "lesson": "Lesson 7",
+      "topic": "Photometry",
+      "recording": "",
+      "slides": "",
+      "homework": "",
+      "solutions": ""
+    },
+    {
+      "lesson": "Lesson 8",
+      "topic": "Thermodynamics",
+      "recording": "https://youtu.be/7ruiLqQ5iIk",
+      "slides": "",
+      "homework": "",
+      "solutions": ""
+    },
+    {
+      "lesson": "Lesson 9",
+      "topic": "Stellar Astrophysics",
+      "recording": "https://youtu.be/1wKWmuzM74M",
+      "slides": "https://docs.google.com/presentation/d/1bKpXffd15g9SpK1sU_XXembpXKVCUz_FRc7WkVHRios/edit?usp=sharing",
+      "homework": "",
+      "solutions": ""
+    },
+    {
+      "lesson": "Lesson 10",
+      "topic": "Solar System",
+      "recording": "https://youtu.be/KVfeTaixXho",
+      "slides": "pdfs/Lesson 10_ Solar System.pdf",
+      "homework": "",
+      "solutions": ""
+    },
+    {
+      "lesson": "Lesson 11",
+      "topic": "Cosmology",
+      "recording": "",
+      "slides": "https://docs.google.com/presentation/d/1SP9S2SJkspBukigpHyCRjczIY6AgperkTt2kxgZt-b0/edit?slide=id.h28c54d184aa84f10_0_0#slide=id.h28c54d184aa84f10_0_0",
+      "homework": "",
+      "solutions": ""
+    },
+    {
+      "lesson": "Lesson 12",
+      "topic": "Lesson name to be announced",
+      "recording": "",
+      "slides": "",
+      "homework": "",
+      "solutions": ""
+    },
+    {
+      "lesson": "Lesson 13",
+      "topic": "Lesson name to be announced",
+      "recording": "",
+      "slides": "",
+      "homework": "",
+      "solutions": ""
+    }
+  ]
 }
